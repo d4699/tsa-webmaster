@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Hands-on interactive activities about AI.">
   <title>Try It | AI Learning Portal</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,19 +31,54 @@
   <main id="main">
     <div class="container">
       <h1 class="page-title">Try It Yourself</h1>
-      <p class="lead">TODO: one or two sentences introducing the activities.</p>
-      <div class="todo">
-        <strong>TODO: Activity 1</strong>
-        Build an interactive activity in JavaScript. Ideas: a simple &ldquo;teach the computer&rdquo; classifier where users label examples, a sorting game showing how an algorithm decides, or a chatbot-style decision tree.
-      </div>
-      <div class="todo">
-        <strong>TODO: Activity 2</strong>
-        A second activity. Keep each one explained: what the user does, and what AI concept it shows.
-      </div>
-      <div class="todo">
-        <strong>TODO: Where to put the code</strong>
-        Create a new file like <code>js/activity1.js</code> and add <code>&lt;script src=&quot;js/activity1.js&quot;&gt;&lt;/script&gt;</code> at the bottom of this page, like quiz.html does.
-      </div>
+      <p class="lead">Reading about AI is one thing. Training it is another. In these two activities you'll teach a computer to sort things, then play a game against an AI that learns your habits as you play.</p>
+
+      <section class="section activity-section" id="activity-1">
+        <span class="tag tag-blue">Activity 1</span>
+        <h2>Teach the computer: sort the fruit</h2>
+        <p><strong>What you do:</strong> Each fruit is described by two features: how <em>sweet</em> it is (left to right) and how <em>crunchy</em> it is (bottom to top). Pick a label and click the chart to add training examples. The background shows what the computer would guess for a new fruit at any spot.</p>
+        <div class="activity">
+          <div class="activity-controls" role="group" aria-label="Choose a label">
+            <button class="btn btn-choice active" data-label="0">&#127822; Add apples</button>
+            <button class="btn btn-choice" data-label="1">&#127819; Add lemons</button>
+            <button class="btn btn-outline" id="knn-sample">Load sample data</button>
+            <button class="btn btn-outline" id="knn-clear">Clear</button>
+          </div>
+          <div class="canvas-wrap">
+            <span class="axis-label axis-y">Crunchy &uarr;</span>
+            <canvas id="knn-canvas" width="600" height="400" aria-label="Chart for adding training examples. Click to add a point."></canvas>
+            <span class="axis-label axis-x">Sweet &rarr;</span>
+          </div>
+          <p class="activity-status" id="knn-status" aria-live="polite">Add some apples and lemons to get started.</p>
+        </div>
+        <div class="callout">
+          <strong>The AI idea:</strong> This is <strong>supervised learning</strong> using a method called <em>k-nearest neighbors</em>. To guess a new fruit, the computer looks at the 3 closest examples you gave it and goes with the majority. Try adding one &ldquo;wrong&rdquo; apple deep in lemon territory: see how one bad example warps the result? That's why data quality matters. Also try adding only a few examples: with too little data, the guesses get rough.
+        </div>
+      </section>
+
+      <section class="section activity-section" id="activity-2">
+        <span class="tag tag-blue">Activity 2</span>
+        <h2>Can you beat the predictor?</h2>
+        <p><strong>What you do:</strong> Play rock, paper, scissors against the computer. It starts out guessing randomly, but it <em>remembers what you tend to play next</em> after each move and uses that to predict you. Play at least 20 rounds and watch its win rate.</p>
+        <div class="activity">
+          <div class="rps-buttons" role="group" aria-label="Your move">
+            <button class="rps-btn" data-move="0" aria-label="Rock">&#9994;<span>Rock</span></button>
+            <button class="rps-btn" data-move="1" aria-label="Paper">&#9995;<span>Paper</span></button>
+            <button class="rps-btn" data-move="2" aria-label="Scissors">&#9996;&#65039;<span>Scissors</span></button>
+          </div>
+          <div class="rps-result" id="rps-result" aria-live="polite">Make your first move!</div>
+          <div class="rps-score">
+            <div><span id="rps-you">0</span>You</div>
+            <div><span id="rps-ties">0</span>Ties</div>
+            <div><span id="rps-ai">0</span>AI</div>
+          </div>
+          <p class="activity-status" id="rps-thinking"></p>
+          <button class="btn btn-outline" id="rps-reset">Reset game &amp; AI memory</button>
+        </div>
+        <div class="callout">
+          <strong>The AI idea:</strong> Humans are bad at being truly random. The computer keeps a simple table counting what you played after each of your moves. That's <strong>learning from data</strong> and <strong>prediction</strong>, the same basic idea behind recommendation apps guessing your next video. The more you play, the more data it has. Can you beat it by being unpredictable?
+        </div>
+      </section>
     </div>
   </main>
 
@@ -54,5 +89,7 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/activity1.js"></script>
+  <script src="js/activity2.js"></script>
 </body>
 </html>

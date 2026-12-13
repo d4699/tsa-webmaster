@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="An interactive learning portal that teaches high school students about artificial intelligence.">
   <title>AI Learning Portal</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,41 +30,68 @@
 
   <section class="hero">
     <div class="container">
-      <h1>Learn how AI really works</h1>
-      <p>An interactive guide for high school students. Explore what AI is, how it learns, and how to use it responsibly.</p>
-      <a class="btn btn-light" href="what-is-ai.html">Start learning</a>
+      <p class="hero-eyebrow">An interactive guide for high school students</p>
+      <h1>AI is everywhere.<br>Learn how it actually works.</h1>
+      <p>Find out what artificial intelligence really is, how machines learn from data, and how to use AI tools wisely and honestly. Then train your own AI and test your knowledge.</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="what-is-ai.html">Start learning</a>
+        <a class="btn btn-ghost" href="try-it.html">Jump to the activities</a>
+      </div>
     </div>
   </section>
 
   <main id="main">
     <div class="container">
-      <h2>Explore the portal</h2>
-      <div class="card-grid">
-        <a class="card" href="what-is-ai.html">
-          <h3>What is AI?</h3>
-          <p>The basics: what AI is, what it isn't, and where you already use it.</p>
-        </a>
-        <a class="card" href="how-ai-learns.html">
-          <h3>How AI Learns</h3>
-          <p>Data, training, and patterns, explained step by step.</p>
-        </a>
-        <a class="card" href="ethics.html">
-          <h3>AI Ethics</h3>
-          <p>Bias, privacy, and using AI responsibly at school and beyond.</p>
-        </a>
-        <a class="card" href="try-it.html">
-          <h3>Try It</h3>
-          <p>Hands-on activities that show AI ideas in action.</p>
-        </a>
-        <a class="card" href="quiz.html">
-          <h3>Quiz</h3>
-          <p>Test what you've learned.</p>
-        </a>
-      </div>
-      <div class="todo">
-        <strong>TODO: Home page</strong>
-        Rewrite the headline, intro and card text in your own words. Consider adding a short &ldquo;why this matters&rdquo; section or a graphic.
-      </div>
+      <section class="section">
+        <h2>Explore the portal</h2>
+        <p class="section-intro">Work through the pages in order, or jump to whatever you're curious about. Each page takes about 5&ndash;10 minutes.</p>
+        <div class="card-grid">
+          <a class="card" href="what-is-ai.html">
+            <span class="card-icon" aria-hidden="true">&#129504;</span>
+            <h3>What is AI?</h3>
+            <p>What AI actually is, the different kinds, where you already use it, and how we got here.</p>
+          </a>
+          <a class="card" href="how-ai-learns.html">
+            <span class="card-icon" aria-hidden="true">&#128202;</span>
+            <h3>How AI Learns</h3>
+            <p>Training data, the three main ways machines learn, and what a neural network really does.</p>
+          </a>
+          <a class="card" href="ethics.html">
+            <span class="card-icon" aria-hidden="true">&#9878;&#65039;</span>
+            <h3>AI Ethics</h3>
+            <p>Bias, privacy, using AI honestly for school, and how to spot fakes.</p>
+          </a>
+          <a class="card" href="try-it.html">
+            <span class="card-icon" aria-hidden="true">&#128377;&#65039;</span>
+            <h3>Try It</h3>
+            <p>Train your own tiny classifier and play against a pattern-guessing algorithm.</p>
+          </a>
+          <a class="card" href="quiz.html">
+            <span class="card-icon" aria-hidden="true">&#9989;</span>
+            <h3>Quiz</h3>
+            <p>Eleven questions to check what you've learned. Instant feedback on every answer.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Why this matters</h2>
+        <div class="stat-grid">
+          <div class="stat">
+            <span class="stat-number">100M</span>
+            <span class="stat-label">ChatGPT reached an estimated 100 million users about two months after launch, one of the fastest-growing apps ever.</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">Every day</span>
+            <span class="stat-label">Spam filters, video recommendations, face unlock and maps all use AI behind the scenes.</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">Your future</span>
+            <span class="stat-label">Almost every career, from medicine to art to engineering, is being changed by AI tools.</span>
+          </div>
+        </div>
+        <p>AI isn't magic, and it isn't going away. Understanding how it works helps you use it well, notice when it gets things wrong, and take part in decisions about how it should be used. That's what this portal is for.</p>
+      </section>
     </div>
   </main>
 

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="How machine learning models learn from data.">
   <title>How AI Learns | AI Learning Portal</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,22 +31,104 @@
   <main id="main">
     <div class="container">
       <h1 class="page-title">How AI Learns</h1>
-      <p class="lead">TODO: one or two sentences introducing this page.</p>
-      <div class="todo">
-        <strong>TODO: Data and training</strong>
-        Explain what training data is and why the quality of data matters.
-      </div>
-      <div class="todo">
-        <strong>TODO: Types of learning</strong>
-        Explain supervised, unsupervised and reinforcement learning, with an example of each.
-      </div>
-      <div class="todo">
-        <strong>TODO: Neural networks</strong>
-        A simple explanation, ideally with a diagram your team makes.
-      </div>
-      <div class="todo">
-        <strong>TODO: Interactive element</strong>
-        Ideas: a step-by-step animation, a click-through diagram, or a &ldquo;guess the pattern&rdquo; mini activity.
+      <p class="lead">AI isn't programmed with answers. It learns them from examples, a lot like how you got better at recognizing handwriting by seeing many different handwriting styles. Here's how that works.</p>
+
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page:</strong>
+        <a href="#data">Data and training</a>
+        <a href="#types">Types of learning</a>
+        <a href="#neural">Neural networks</a>
+        <a href="#neuron-demo">Try a neuron</a>
+      </nav>
+
+      <section class="section" id="data">
+        <h2>Data and training</h2>
+        <p><strong>Training data</strong> is the set of examples an AI learns from. For a spam filter it's emails marked &ldquo;spam&rdquo; or &ldquo;not spam.&rdquo; For a chatbot it's huge amounts of text from books and websites.</p>
+        <ol class="steps">
+          <li><strong>Collect data.</strong> Gather lots of examples (often millions).</li>
+          <li><strong>Train.</strong> The model makes a guess for each example, checks how wrong it was, and adjusts itself a tiny bit to be less wrong next time. This repeats over and over.</li>
+          <li><strong>Test.</strong> Check the model on examples it has <em>never seen</em> to make sure it learned real patterns and didn't just memorize.</li>
+          <li><strong>Use it.</strong> The trained model makes predictions on new, real-world data.</li>
+        </ol>
+        <div class="callout">
+          <strong>Garbage in, garbage out.</strong> A model can only be as good as its data. If the data is too small, full of mistakes, or doesn't represent everyone, the model will learn the wrong lessons. For example, a face-recognition system trained mostly on light-skinned faces will work worse on darker-skinned faces. (More on this on the <a href="ethics.html">AI Ethics</a> page.)
+        </div>
+      </section>
+
+      <section class="section" id="types">
+        <h2>Three types of machine learning</h2>
+        <div class="card-grid">
+          <div class="card card-static">
+            <h3>Supervised learning</h3>
+            <p>The model learns from examples that come <strong>with the correct answer</strong> (called labels), like a student with an answer key.</p>
+            <p class="example"><strong>Example:</strong> Thousands of photos labeled &ldquo;cat&rdquo; or &ldquo;dog&rdquo; teach a model to tell them apart.</p>
+          </div>
+          <div class="card card-static">
+            <h3>Unsupervised learning</h3>
+            <p>The model gets data with <strong>no labels</strong> and has to find patterns or groups on its own.</p>
+            <p class="example"><strong>Example:</strong> A store groups customers with similar shopping habits, without being told what the groups should be.</p>
+          </div>
+          <div class="card card-static">
+            <h3>Reinforcement learning</h3>
+            <p>The model learns by <strong>trial and error</strong>, getting rewards for good actions and penalties for bad ones, like training a dog with treats.</p>
+            <p class="example"><strong>Example:</strong> AlphaGo got better at Go by playing millions of games against itself and learning which moves led to wins.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="neural">
+        <h2>Neural networks, simply explained</h2>
+        <p>A <strong>neural network</strong> is a type of model loosely inspired by the brain. It is made of layers of simple units called <strong>neurons</strong>. Each neuron takes in numbers, multiplies each by a <strong>weight</strong> (how important that input is), adds them up, and passes the result on.</p>
+        <figure class="diagram">
+          <svg viewBox="0 0 520 260" role="img" aria-labelledby="nn-title nn-desc">
+            <title id="nn-title">Diagram of a simple neural network</title>
+            <desc id="nn-desc">Three input neurons connect to four hidden neurons, which connect to two output neurons.</desc>
+            <g class="nn-lines">
+              <line x1="80" y1="60" x2="260" y2="40"/><line x1="80" y1="60" x2="260" y2="100"/><line x1="80" y1="60" x2="260" y2="160"/><line x1="80" y1="60" x2="260" y2="220"/>
+              <line x1="80" y1="130" x2="260" y2="40"/><line x1="80" y1="130" x2="260" y2="100"/><line x1="80" y1="130" x2="260" y2="160"/><line x1="80" y1="130" x2="260" y2="220"/>
+              <line x1="80" y1="200" x2="260" y2="40"/><line x1="80" y1="200" x2="260" y2="100"/><line x1="80" y1="200" x2="260" y2="160"/><line x1="80" y1="200" x2="260" y2="220"/>
+              <line x1="260" y1="40" x2="440" y2="90"/><line x1="260" y1="100" x2="440" y2="90"/><line x1="260" y1="160" x2="440" y2="90"/><line x1="260" y1="220" x2="440" y2="90"/>
+              <line x1="260" y1="40" x2="440" y2="170"/><line x1="260" y1="100" x2="440" y2="170"/><line x1="260" y1="160" x2="440" y2="170"/><line x1="260" y1="220" x2="440" y2="170"/>
+            </g>
+            <g class="nn-input"><circle cx="80" cy="60" r="18"/><circle cx="80" cy="130" r="18"/><circle cx="80" cy="200" r="18"/></g>
+            <g class="nn-hidden"><circle cx="260" cy="40" r="18"/><circle cx="260" cy="100" r="18"/><circle cx="260" cy="160" r="18"/><circle cx="260" cy="220" r="18"/></g>
+            <g class="nn-output"><circle cx="440" cy="90" r="18"/><circle cx="440" cy="170" r="18"/></g>
+            <g class="nn-labels"><text x="80" y="250">Input</text><text x="260" y="256">Hidden</text><text x="440" y="215">Output</text><text x="476" y="95">cat</text><text x="476" y="175">dog</text></g>
+          </svg>
+          <figcaption>Information flows left to right. Inputs (like pixel values from a photo) pass through hidden layers, and the output layer gives the answer. Original diagram created for this site.</figcaption>
+        </figure>
+        <p>When the network guesses wrong during training, it slightly adjusts its weights so the right answer gets a little more likely. After millions of tiny adjustments, the weights &ldquo;store&rdquo; what it has learned. <strong>Deep learning</strong> just means using networks with many hidden layers. Large chatbots have <em>billions</em> of weights.</p>
+      </section>
+
+      <section class="section" id="neuron-demo">
+        <h2>Try it: be a neuron</h2>
+        <p>This single neuron decides <strong>&ldquo;Should I go to the beach today?&rdquo;</strong> Turn the inputs on or off and drag the weights to change how much each one matters. If the weighted total reaches the threshold, the neuron &ldquo;fires&rdquo; and says yes.</p>
+        <div class="activity" id="neuron">
+          <div class="neuron-rows">
+            <div class="neuron-row">
+              <label><input type="checkbox" data-input="0" checked> It's sunny</label>
+              <label class="weight">Weight <input type="range" min="-5" max="5" step="1" value="4" data-weight="0"> <output>4</output></label>
+            </div>
+            <div class="neuron-row">
+              <label><input type="checkbox" data-input="1"> I have homework</label>
+              <label class="weight">Weight <input type="range" min="-5" max="5" step="1" value="-3" data-weight="1"> <output>-3</output></label>
+            </div>
+            <div class="neuron-row">
+              <label><input type="checkbox" data-input="2" checked> My friends are going</label>
+              <label class="weight">Weight <input type="range" min="-5" max="5" step="1" value="2" data-weight="2"> <output>2</output></label>
+            </div>
+            <div class="neuron-row">
+              <label class="weight">Threshold <input type="range" min="-5" max="10" step="1" value="5" id="threshold"> <output id="threshold-out">5</output></label>
+            </div>
+          </div>
+          <div class="neuron-result" id="neuron-result" aria-live="polite"></div>
+        </div>
+        <p class="hint">Notice that a <em>negative</em> weight pushes the decision toward &ldquo;no.&rdquo; Training a real network means a computer automatically finds good weights like these, for millions of neurons at once.</p>
+      </section>
+
+      <div class="next-page">
+        <span>Next up</span>
+        <a class="btn" href="ethics.html">AI Ethics &rarr;</a>
       </div>
     </div>
   </main>
@@ -58,5 +140,6 @@
   </footer>
 
   <script src="js/main.js"></script>
+  <script src="js/neuron.js"></script>
 </body>
 </html>

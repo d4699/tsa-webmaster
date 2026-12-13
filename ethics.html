@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Bias, privacy and responsible use of AI.">
   <title>AI Ethics | AI Learning Portal</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,22 +31,111 @@
   <main id="main">
     <div class="container">
       <h1 class="page-title">AI Ethics &amp; Responsible Use</h1>
-      <p class="lead">TODO: one or two sentences introducing this page.</p>
-      <div class="todo">
-        <strong>TODO: Bias</strong>
-        How AI can be unfair, with real documented examples (cite them).
-      </div>
-      <div class="todo">
-        <strong>TODO: Privacy</strong>
-        What data AI tools collect and how students can protect themselves.
-      </div>
-      <div class="todo">
-        <strong>TODO: Using AI for school</strong>
-        Honest, practical guidance: when AI helps learning and when it replaces it. Mention academic honesty.
-      </div>
-      <div class="todo">
-        <strong>TODO: Spotting AI-generated content</strong>
-        Tips for recognizing deepfakes and AI-written misinformation.
+      <p class="lead">AI is a powerful tool, and like any tool it can be used well or badly. This page looks at the biggest problems with AI today and gives you practical ways to use it responsibly.</p>
+
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page:</strong>
+        <a href="#bias">Bias</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#school">AI for school</a>
+        <a href="#spotting">Spotting AI content</a>
+      </nav>
+
+      <section class="section" id="bias">
+        <h2>Bias: when AI is unfair</h2>
+        <p>AI learns from data made by people, so it can pick up people's biases, or the gaps in who was included. Because AI can make decisions about thousands of people at once, small unfairness can turn into big harm. These are real, documented cases:</p>
+        <div class="card-grid">
+          <div class="card card-static">
+            <h3>Face recognition</h3>
+            <p>The 2018 <em>Gender Shades</em> study tested commercial face-analysis systems. They misidentified the gender of darker-skinned women up to <strong>34.7%</strong> of the time, but lighter-skinned men less than <strong>1%</strong> of the time. The training data had far fewer darker-skinned faces.</p>
+          </div>
+          <div class="card card-static">
+            <h3>Hiring</h3>
+            <p>Amazon built an AI to rank job applicants, then scrapped it after finding it <strong>downgraded r&eacute;sum&eacute;s that included the word &ldquo;women's&rdquo;</strong> (like &ldquo;women's chess club&rdquo;). It had learned from ten years of mostly male hires.</p>
+          </div>
+          <div class="card card-static">
+            <h3>Criminal justice</h3>
+            <p>A 2016 ProPublica investigation of COMPAS, a tool that predicts whether defendants will reoffend, found Black defendants were <strong>almost twice as likely</strong> as white defendants to be wrongly labeled high-risk.</p>
+          </div>
+        </div>
+        <div class="callout">
+          <strong>What helps:</strong> diverse and representative training data, testing how a system performs for different groups, being open about how decisions are made, and keeping humans in charge of important decisions.
+        </div>
+      </section>
+
+      <section class="section" id="privacy">
+        <h2>Privacy: what AI knows about you</h2>
+        <p>AI systems run on data, and a lot of that data is about you: what you search, watch, like, say to voice assistants, and type into chatbots. Some AI companies may use your conversations to train future models, and people at the company may be able to read them.</p>
+        <h3>How to protect yourself</h3>
+        <ul class="check-list">
+          <li><strong>Don't share personal info</strong> with chatbots: your full name, address, school, passwords, or photos of ID cards.</li>
+          <li><strong>Check the settings.</strong> Many AI tools let you turn off chat history or opt out of having your data used for training.</li>
+          <li><strong>Think before you post photos.</strong> Public pictures can be collected and used to train face-recognition systems or to make deepfakes.</li>
+          <li><strong>Read the age rules.</strong> Many AI services require users to be 13 or older, and some require a parent's permission until 18.</li>
+          <li><strong>Review app permissions</strong> for your microphone, camera, location and contacts.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="school">
+        <h2>Using AI for school</h2>
+        <p>AI can be a great study partner, or a shortcut that stops you from actually learning. The question to ask is: <strong>&ldquo;Is this helping me think, or thinking for me?&rdquo;</strong></p>
+        <div class="compare">
+          <div class="compare-col good">
+            <h3>&#9989; Helps you learn</h3>
+            <ul>
+              <li>Explaining a confusing topic in a different way</li>
+              <li>Quizzing you before a test</li>
+              <li>Brainstorming ideas you then develop yourself</li>
+              <li>Giving feedback on a draft <em>you</em> wrote</li>
+              <li>Helping you find and fix a bug you're stuck on, then explaining why</li>
+            </ul>
+          </div>
+          <div class="compare-col bad">
+            <h3>&#10060; Replaces learning</h3>
+            <ul>
+              <li>Turning in AI-written work as your own</li>
+              <li>Copying answers without understanding them</li>
+              <li>Using AI when your teacher said not to</li>
+              <li>Trusting AI facts without checking them</li>
+              <li>Making up sources, or using fake ones AI invented</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout">
+          <strong>Academic honesty:</strong> Every school and teacher has different rules. When in doubt, ask, and always say when and how you used AI. Also remember that AI <strong>&ldquo;hallucinates&rdquo;</strong>: it can invent facts, quotes and citations that sound real but aren't. You are responsible for anything you turn in.
+        </div>
+      </section>
+
+      <section class="section" id="spotting">
+        <h2>Spotting AI-generated content</h2>
+        <p><strong>Deepfakes</strong> are realistic fake images, videos or audio made with AI. They're getting better fast, so looking for visual mistakes isn't enough on its own. Use both checks below.</p>
+        <div class="card-grid">
+          <div class="card card-static">
+            <h3>&#128064; Look closely</h3>
+            <ul>
+              <li>Hands, fingers, teeth and ears that look wrong</li>
+              <li>Text in the background that's garbled</li>
+              <li>Skin that looks too smooth or waxy</li>
+              <li>Lighting and shadows that don't match</li>
+              <li>Lips that don't quite match the audio</li>
+              <li>Writing that's generic, repetitive, or confidently states things that are false</li>
+            </ul>
+          </div>
+          <div class="card card-static">
+            <h3>&#128269; Check the source (SIFT)</h3>
+            <ul>
+              <li><strong>S</strong>top. Strong emotions are a warning sign. Pause before sharing.</li>
+              <li><strong>I</strong>nvestigate the source. Who posted it? Are they trustworthy?</li>
+              <li><strong>F</strong>ind better coverage. Are real news outlets reporting it?</li>
+              <li><strong>T</strong>race it back. Use a reverse image search to find the original.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="next-page">
+        <span>Next up</span>
+        <a class="btn" href="try-it.html">Try It &rarr;</a>
       </div>
     </div>
   </main>

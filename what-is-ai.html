@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="An introduction to artificial intelligence for high school students.">
   <title>What is AI | AI Learning Portal</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -31,22 +31,81 @@
   <main id="main">
     <div class="container">
       <h1 class="page-title">What is AI?</h1>
-      <p class="lead">TODO: one or two sentences introducing this page.</p>
-      <div class="todo">
-        <strong>TODO: Definition</strong>
-        Explain what artificial intelligence is in plain language a 9th grader would understand.
-      </div>
-      <div class="todo">
-        <strong>TODO: Types of AI</strong>
-        Cover the main kinds (for example narrow vs. general AI) and how they differ.
-      </div>
-      <div class="todo">
-        <strong>TODO: AI in everyday life</strong>
-        Give real examples students already use. Add images or icons, and cite every source on the References page.
-      </div>
-      <div class="todo">
-        <strong>TODO: Short history</strong>
-        Optional: a timeline of key moments in AI. A visual timeline would also score well for graphics.
+      <p class="lead">You probably used artificial intelligence a dozen times today without noticing. This page explains what AI is, the different kinds, where it shows up in your life, and how it got here.</p>
+
+      <nav class="toc" aria-label="On this page">
+        <strong>On this page:</strong>
+        <a href="#definition">Definition</a>
+        <a href="#types">Types of AI</a>
+        <a href="#everyday">AI in everyday life</a>
+        <a href="#history">Short history</a>
+      </nav>
+
+      <section class="section" id="definition">
+        <h2>A plain-language definition</h2>
+        <p><strong>Artificial intelligence (AI)</strong> is the field of building computer systems that can do tasks that normally need human intelligence, like recognizing faces, understanding speech, translating languages, making decisions, or writing text.</p>
+        <p>The big difference between AI and regular software is <em>how</em> it gets its instructions. A normal program follows rules a programmer wrote by hand: &ldquo;if the user clicks this, do that.&rdquo; Most modern AI instead <strong>learns its own rules from examples</strong>. Show it thousands of photos labeled &ldquo;cat&rdquo; and &ldquo;dog&rdquo; and it figures out the patterns that separate them on its own.</p>
+        <div class="callout">
+          <strong>Key idea:</strong> AI doesn't &ldquo;think&rdquo; or &ldquo;understand&rdquo; the way people do. It finds patterns in data and uses them to make predictions. That's powerful, but it also means AI can be confidently wrong.
+        </div>
+      </section>
+
+      <section class="section" id="types">
+        <h2>Types of AI</h2>
+        <p>People sort AI into categories based on how capable it is.</p>
+        <div class="card-grid">
+          <div class="card card-static">
+            <span class="tag tag-green">Exists today</span>
+            <h3>Narrow AI</h3>
+            <p>Also called &ldquo;weak AI.&rdquo; It's very good at one specific job, like playing chess, recommending songs, or detecting spam, but can't do anything outside that job. <strong>Every AI that exists today is narrow AI</strong>, including chatbots.</p>
+          </div>
+          <div class="card card-static">
+            <span class="tag tag-yellow">Being researched</span>
+            <h3>General AI (AGI)</h3>
+            <p>A hypothetical AI that could learn and do <em>any</em> intellectual task a human can, switching between subjects the way you do between classes. Experts disagree a lot about whether or when it will be built.</p>
+          </div>
+          <div class="card card-static">
+            <span class="tag tag-red">Science fiction</span>
+            <h3>Superintelligent AI</h3>
+            <p>An AI that would be smarter than the best humans in almost every area. It's a popular topic in movies and a serious topic in AI safety research, but it doesn't exist.</p>
+          </div>
+        </div>
+        <p>You'll also hear about <strong>generative AI</strong>: AI that creates new content such as text, images, music or video. Tools like ChatGPT, Gemini, Claude and image generators are generative AI, and they're still narrow AI.</p>
+      </section>
+
+      <section class="section" id="everyday">
+        <h2>AI in everyday life</h2>
+        <ul class="icon-list">
+          <li><span aria-hidden="true">&#128241;</span><div><strong>Face unlock</strong> on your phone compares your face to a stored model of it.</div></li>
+          <li><span aria-hidden="true">&#127916;</span><div><strong>Recommendations</strong> on YouTube, TikTok, Netflix and Spotify predict what you'll watch or listen to next.</div></li>
+          <li><span aria-hidden="true">&#128231;</span><div><strong>Spam filters</strong> learn which emails are junk from millions of examples.</div></li>
+          <li><span aria-hidden="true">&#128506;&#65039;</span><div><strong>Maps and navigation</strong> predict traffic and find the fastest route.</div></li>
+          <li><span aria-hidden="true">&#9000;&#65039;</span><div><strong>Autocorrect and text prediction</strong> guess the next word you'll type.</div></li>
+          <li><span aria-hidden="true">&#127897;&#65039;</span><div><strong>Voice assistants</strong> like Siri and Alexa turn speech into text and figure out what you want.</div></li>
+          <li><span aria-hidden="true">&#128247;</span><div><strong>Photo filters</strong> detect faces and track them in real time.</div></li>
+          <li><span aria-hidden="true">&#127973;</span><div><strong>Healthcare</strong> tools help doctors spot signs of disease in X-rays and scans.</div></li>
+        </ul>
+      </section>
+
+      <section class="section" id="history">
+        <h2>A short history of AI</h2>
+        <ol class="timeline">
+          <li><span class="timeline-year">1950</span><div><strong>The Turing Test.</strong> Alan Turing asks &ldquo;Can machines think?&rdquo; and proposes a test: can a machine hold a conversation well enough to pass as human?</div></li>
+          <li><span class="timeline-year">1956</span><div><strong>AI gets its name.</strong> John McCarthy and others hold a summer workshop at Dartmouth College and coin the term &ldquo;artificial intelligence.&rdquo;</div></li>
+          <li><span class="timeline-year">1958</span><div><strong>The perceptron.</strong> Frank Rosenblatt builds an early artificial neuron that can learn simple patterns, the ancestor of today's neural networks.</div></li>
+          <li><span class="timeline-year">1970s&ndash;80s</span><div><strong>&ldquo;AI winters.&rdquo;</strong> Big promises aren't met, and funding dries up. Progress slows for years at a time.</div></li>
+          <li><span class="timeline-year">1997</span><div><strong>Deep Blue beats Kasparov.</strong> IBM's chess computer defeats the reigning world chess champion.</div></li>
+          <li><span class="timeline-year">2012</span><div><strong>The deep learning boom.</strong> A neural network called AlexNet crushes an image-recognition contest (ImageNet), showing what big data plus powerful graphics chips can do.</div></li>
+          <li><span class="timeline-year">2016</span><div><strong>AlphaGo.</strong> DeepMind's AI beats world champion Lee Sedol at Go, a game far more complex than chess.</div></li>
+          <li><span class="timeline-year">2017</span><div><strong>The Transformer.</strong> Google researchers publish &ldquo;Attention Is All You Need,&rdquo; the design behind almost all modern chatbots.</div></li>
+          <li><span class="timeline-year">2022</span><div><strong>ChatGPT launches.</strong> Generative AI goes mainstream as millions of people start chatting with an AI.</div></li>
+          <li><span class="timeline-year">Today</span><div><strong>AI everywhere.</strong> AI tools write, code, draw and assist in schools and jobs, and governments are writing the first AI laws, like the EU AI Act (2024).</div></li>
+        </ol>
+      </section>
+
+      <div class="next-page">
+        <span>Next up</span>
+        <a class="btn" href="how-ai-learns.html">How AI Learns &rarr;</a>
       </div>
     </div>
   </main>
